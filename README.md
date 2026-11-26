@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # MonteSuivi
 
 MonteSuivi est une application permettant le suivi des ateliers (Montessori) pratiqués par des enfants de maternelle. Elle est développée bénévolement à la demande de la maîtresse de ma fille. L'objectif est de lui faire gagner du temps, d'éviter de jongler entre différents classeurs et les oublis éventuels.
